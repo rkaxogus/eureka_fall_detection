@@ -1,0 +1,64 @@
+# =========================
+# Model weights (anywhere)
+# =========================
+*.pt
+*.pth
+*.onnx
+
+# =========================
+# Datasets / media (anywhere)
+# =========================
+Sample/
+1014folder/
+datasets/
+data/
+**/images/
+**/labels/
+**/*.jpg
+**/*.png
+**/*.mp4
+**/*.avi
+
+# =========================
+# YOLO / training outputs
+# =========================
+runs/
+detect_result/
+detect_results/
+results/
+output/
+
+# =========================
+# Eureka project internals (keep code only)
+# =========================
+eureka_p/**/weights/
+eureka_p/**/runs/
+eureka_p/**/results/
+eureka_p/**/output/
+eureka_p/**/detect_result/
+eureka_p/**/images/
+eureka_p/**/labels/
+eureka_p/**/datasets/
+eureka_p/**/data/
+eureka_p/**/traced_model.pt
+
+# =========================
+# Text / data-like files (exclude)
+# =========================
+*.txt
+*.csv
+*.tsv
+
+# =========================
+# Python / cache
+# =========================
+__pycache__/
+*.pyc
+*.log
+*.tmp
+
+# =========================
+# OS
+# =========================
+.DS_Store
+Thumbs.db
